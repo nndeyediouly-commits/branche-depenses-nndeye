@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/navigation_accueil">
+
+    <fragment
+        android:id="@+id/navigation_accueil"
+        android:name="com.example.ourapp.ui.HomeFragment"
+        android:label="Accueil"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/navigation_depenses"
+        android:name="com.example.ourapp.ui.DepenseListFragment"
+        android:label="Dépenses"
+        tools:layout="@layout/fragment_depense_list">
+
+        <action
+            android:id="@+id/action_list_to_form"
+            app:destination="@id/navigation_depense_form" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_depense_form"
+        android:name="com.example.ourapp.ui.DepenseFormFragment"
+        android:label="Nouvelle Dépense"
+        tools:layout="@layout/fragment_depense_form" />
+
+</navigation>
